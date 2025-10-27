@@ -1,4 +1,3 @@
-Dans le terminal du dossier POC_Avatar_Virtuel
 
 git lfs track "*.psd"
 git lfs track "*.tga"
